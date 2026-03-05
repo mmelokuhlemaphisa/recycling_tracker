@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recycling Tracker</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#2e7d32;
+color:white;
+}
+
+.navbar h2{
+font-weight:600;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:15px;
+}
+
+.nav-links a:hover{
+text-decoration:underline;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 60px;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:42px;
+color:#222;
+margin-bottom:20px;
+}
+
+.hero-text p{
+color:#555;
+font-size:18px;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.buttons a{
+padding:12px 25px;
+text-decoration:none;
+border-radius:6px;
+margin-right:10px;
+font-size:15px;
+}
+
+.btn-register{
+background:#2e7d32;
+color:white;
+}
+
+.btn-login{
+background:white;
+color:#2e7d32;
+border:2px solid #2e7d32;
+}
+
+.btn-register:hover{
+background:#1b5e20;
+}
+
+.btn-login:hover{
+background:#2e7d32;
+color:white;
+}
+
+/* HERO IMAGE */
+
+.hero-image img{
+width:420px;
+}
+
+/* FEATURES */
+
+.features{
+padding:60px;
+background:white;
+text-align:center;
+}
+
+.features h2{
+margin-bottom:40px;
+color:#333;
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.feature{
+background:#f4f6f9;
+padding:25px;
+border-radius:10px;
+width:250px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.feature h3{
+color:#2e7d32;
+margin-bottom:10px;
+}
+
+.feature p{
+color:#555;
+font-size:14px;
+line-height:1.6;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:20px;
+background:#2e7d32;
+color:white;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<h2>♻ Recycling Tracker</h2>
+
+<div class="nav-links">
+<a href="/login">Login</a>
+<a href="/register">Register</a>
+</div>
+
+</div>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Track Your Recycling <br> Make The Planet Greener 🌍</h1>
+
+<p>
+Join the Recycling Tracker platform and start logging your recycling activities.
+Earn points, gain recognition, and help build a sustainable future.
+</p>
+
+<div class="buttons">
+<a href="/register" class="btn-register">Get Started</a>
+<a href="/login" class="btn-login">Login</a>
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://cdn-icons-png.flaticon.com/512/679/679720.png" alt="Recycling">
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features">
+
+<h2>Why Use Recycling Tracker?</h2>
+
+<div class="feature-container">
+
+<div class="feature">
+<h3>Track Recycling</h3>
+<p>Log your recycling activities easily and keep a record of your environmental contributions.</p>
+</div>
+
+<div class="feature">
+<h3>Earn Points</h3>
+<p>Get points for every recycling activity you submit and move up the leaderboard.</p>
+</div>
+
+<div class="feature">
+<h3>Rewards</h3>
+<p>Exchange your points for rewards and gain recognition for helping the environment.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<p>© 2026 Recycling Tracker | DUT Student Project</p>
+
+</div>
+
+</body>
+</html>
